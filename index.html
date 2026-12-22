@@ -6,29 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eric Carlson Web Developer</title>
     <link rel="stylesheet" href="./style.css">
-    <link href="https://fonts.googleapis.com/css?family=Lora:100,200,300,400,700,900|Montserrat:100,200,300,400,500"
+    <link href="https://fonts.googleapis.com/css?family=Gelasio:100,200,300,400,700,900|Montserrat:100,200,300,400,500"
         rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+      <link rel="icon" type="image/png" href="./assets/favicon.png">
 </head>
 
 <body>
-    <div class="hero-container lazyload" data-sizes="auto" style="
-         background-image: url('./assets/hero-small.jpg');
-         background-repeat: no-repeat;
-         background-size: cover;
-         background-position: center center;
-         " data-bg="./assets/hero.jpg" data-srcset="./assets/hero.jpg 300w,
-         ./assets/hero.jpg 600w,
-         ./assets/hero.jpg 900w">
+    <div class="hero-container">
         <div class="hero-gradient"></div>
         <div class="hero-inner">
+            <img class="headshot" src="./assets/headshot.png" alt="">
+            <img class="headshot-mobile" src="./assets/headshot_mobile.png" alt="">
             <h1>HELLO! I'M ERIC CARLSON</h1>
-            <h2>I'm a full stack web developer working in Los Angeles.</h2>
+            <h2>Los Angeles-Based Senior Full Stack Web Developer</h2>
             <ul>
                 <li data-aos="fade-up" data-aos-easing="ease-out" data-aos-anchor-placement='top' data-aos-duration="600" data-aos-delay="50"><a
                         class="middle scrollLink" href="#about">ABOUT ME</a></li>
                 <li data-aos="fade-up" data-aos-easing="ease-out" data-aos-anchor-placement='top' data-aos-duration="600" data-aos-delay="150"><a
-                        class="middle scrollLink" href="#projects">PROJECTS</a></li>
+                        class="middle scrollLink" href="#projects">MY WORK</a></li>
                 <li data-aos="fade-up" data-aos-easing="ease-out" data-aos-anchor-placement='top' data-aos-duration="600" data-aos-delay="250"><a
                         class="middle scrollLink" href="#skills">SKILLS</a></li>
                 <li data-aos="fade-up" data-aos-easing="ease-out" data-aos-anchor-placement='top' data-aos-duration="600" data-aos-delay="250"><a
@@ -51,18 +47,13 @@
                 ./assets/chalk-background.jpg 900w">
                 <div class="top-left-inner">
                     <div class="about-me-line"><span>ABOUT ME</span></div>
-                    <p>I am a full stack developer with experience using React/Node/Express/Mongo as well as Shopify
-                        to build web apps, eager to quickly learn new technical skills and adapt to new work
-                        environments.
-                        I am an active, engaging team member and a driven, dedicated employee. I am searching for the
-                        right
-                        company where I can pursue my creative and artistic passions I developed in film school while
-                        also utilizing
-                        my leadership and problem-solving skills I developed as a server captain. Working with an
-                        engaged and driven
-                        team to create an intuitive, easily accessible user experience is extremely rewarding for me. I
-                        relish in the
-                        problem solving and optimization aspects of web development.</p>
+                    <p> I am a senior full stack developer with with over 6 years of experience in fast-paced ecommerce agency environments. I bring a strong background in building scalable, high-converting, and secure web applications that prioritize seamless user experiences. 
+                    </p>
+                    <p>
+                        Working at ecommerce agencies has honed my ability to architect end-to-end solutions across the full stack, collaborate directly with diverse stakeholders, and deliver clean, maintainable code under tight deadlines.
+                    </p>
+                    <p>
+                        I am eager to bring my background in high-performance transactional systems to your engineering team. Thank you for your time and consideration, and I look forward to discussing how my experience aligns with your goals!
                 </div>
             </div>
             <div class="top-right lazyload icon-container" data-sizes="auto" style="
@@ -112,220 +103,289 @@
                 <div class="bottom-right-inner">
                     <div class="about-me-line"><span>CONTINUED</span></div>
                     <p>When I am not coding, I enjoy going to the movies,
-                        growing my youtube channel, and attending the occasional Dodger game.</p>
+                        spending time with my wife and two fur babies, and attending the occasional Dodger game.</p>
                 </div>
             </div>
         </div>
+    </div>
+        <div class="title-container lazyload" data-sizes="auto" style="
+            background-image: url('./assets/chalk-background-small.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            " data-bg="./assets/chalk-background.jpg" data-srcset="./assets/chalk-background.jpg 300w,
+            ./assets/chalk-background.jpg 600w,
+            ./assets/chalk-background.jpg 900w">
+            <h2>MY WORK</h2>
     </div>
     <div class="projects-container">
         <a id='projects' class="anchor"></a>
         <div class="projects-inner">
             <ul>
-                <li class="projects-block lazyload" data-sizes="auto" style="
-                    background-image: url('./assets/screenshots/vc_background.png');
+                <li class="projects-block">
+                    <div class="projects-background lazyload" data-sizes="auto" style="
+                    background-image: url('./assets/screenshots/project_1/background.png');
                     background-repeat: no-repeat;
                     background-size: cover;
                     background-position: center center;
-                    " data-bg="./assets/screenshots/vc_background.png" data-srcset="./assets/screenshots/vc_background.png 300w,
-                    ./assets/screenshots/vc_background.png 600w,
-                    ./assets/screenshots/vc_background.png 900w">
-                    <div class="hero-gradient"></div>
-                    <div class="projects-header vc">
-                        <h2>VEGGIECRAFT FARMS</h2>
+                    " data-bg="./assets/screenshots/project_1/background.png" data-srcset="./assets/screenshots/project_1/background.png 300w,
+                    ./assets/screenshots/project_1/background.png 600w,
+                    ./assets/screenshots/project_1/background.png 900w"></div>
+                    <div class="projects-gradient"></div>
+                    <div class="projects-header projects-1">
+                        <h2>OLIVE & JUNE</h2>
                     </div>
                     <div class="projects-link-container">
-                        <div class="scrollLink-container"><a class="middle vc-link"
-                                href="https://veggiecraftfarms.com/">VIEW SITE</a></div>
+                        <div class="scrollLink-container"><a class="middle"
+                                href="https://oliveandjune.com/" target="_blank">VIEW SITE</a></div>
                     </div>
                     <div class="projects-info-container lazyload">
-                        <p class="projects-info-inner">
-                            A direct to consumer store for Cauliflower and Rice based pastas built with Shopify. The
-                            current home page, product pages, recipes pages, and press page were built by me. Care was
-                            taken to optimize page load speed and responsiveness.
-                        </p>
+                        <div class="projects-info-inner">
+                            <h3>THE BRAND</h3>
+                            <p>
+                                - A direct to consumer store for a nailcare and beauty brand generating $100m+ annually
+                            </p>
+                            <h3>MY CONTRIBUTION</h3>
+                            <p>
+                                - Oversaw the discovery, development, and deployment of ground up theme rebuild
+                                for client based on Shopify's Horizon theme
+                            </p>
+                            <p>
+                                - Implemented a custom, frontend (Liquid & Javascript) to backend
+                                (Shopify Cart Transform Function) rebuild of the client's bundle
+                                product system
+                            </p>
+
+                        </div>
                     </div>
                     <div class="projects-image-container" data-aos="fade-left" data-aos-duration="2000"
                         data-aos-anchor-placement='center-bottom'>
-                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/vc_final-2.png 300w,
-                        ./assets/screenshots/vc_final-2.png 600w,
-                        ./assets/screenshots/vc_final-2.png 900w" alt="">
+                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/project_1/device.png 300w,
+                        ./assets/screenshots/project_1/device.png 600w,
+                        ./assets/screenshots/project_1/device.png 900w" alt="">
                     </div>
                 </li>
-                <li class="projects-block lazyload" data-sizes="auto" style="
-                    background-image: url('./assets/screenshots/qv_background.png');
+                <li class="projects-block">
+                    <div class="projects-background lazyload" data-sizes="auto" style="
+                    background-image: url('./assets/screenshots/project_2/background.png');
                     background-repeat: no-repeat;
                     background-size: cover;
                     background-position: center center;
-                    " data-bg="./assets/screenshots/qv_background.png" data-srcset="./assets/screenshots/qv_background.png 300w,
-                    ./assets/screenshots/qv_background.png 600w,
-                    ./assets/screenshots/qv_background.png 900w">
-                    <div class="hero-gradient"></div>
-                    <div class="projects-header qv">
-                        <h2>QUEEN V</h2>
+                    " data-bg="./assets/screenshots/project_2/background.png" data-srcset="./assets/screenshots/project_2/background.png 300w,
+                    ./assets/screenshots/project_2/background.png 600w,
+                    ./assets/screenshots/project_2/background.png 900w"></div>
+                    <div class="projects-gradient"></div>
+                    <div class="projects-header projects-2">
+                        <h2>WYZE</h2>
                     </div>
                     <div class="projects-link-container">
-                        <div class="scrollLink-container"><a class="middle qv-link" href="https://queenvlife.com/">VIEW
+                        <div class="scrollLink-container"><a target="_blank" class="middle" href="https://www.wyze.com/">VIEW
                                 SITE</a></div>
                     </div>
                     <div class="projects-image-container" data-aos="fade-right" data-aos-duration="2000"
                         data-aos-anchor-placement='center-bottom'>
-                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/qv_final-2.png 300w,
-                    ./assets/screenshots/qv_final-2.png 600w,
-                    ./assets/screenshots/qv_final-2.png 900w" alt="">
+                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/project_2/device.png 300w,
+                    ./assets/screenshots/project_2/device.png 600w,
+                    ./assets/screenshots/project_2/device.png 900w" alt="">
                     </div>
                     <div class="projects-info-container lazyload">
-                        <p class="projects-info-inner">
-                            A direct to consumer store for women's health built with Shopify. The
-                            current shop now page was built by me. Site wide page speed optimization was done by me.
-                        </p>
+                        <div class="projects-info-inner">
+                            <h3>THE BRAND</h3>
+                            <p>
+                                - A direct to consumer store for a technology and hardware brand generating $100m+ annually
+                            </p>
+                            <h3>MY CONTRIBUTION</h3>
+                            <p>
+                                - Worked directly with the client as an FTE resource implementing numerous custom frontend features on client's DTC storefront 
+                            </p>
+                            <p>
+                                - Led the discovery, development, and deployment of client's transition from Shopify scripts to Shopify functions. Implemented numerous custom discount features for product and shipping discounts.
+                            </p>
+                        </div>
                     </div>
                 </li>
-                <li class="projects-block lazyload" data-sizes="auto" style="
-                    background-image: url('./assets/screenshots/thrive_background.png');
+                <li class="projects-block">
+                    <div class="projects-background lazyload" data-sizes="auto" style="
+                    background-image: url('./assets/screenshots/project_3/background.png');
                     background-repeat: no-repeat;
                     background-size: cover;
                     background-position: center center;
-                    " data-bg="./assets/screenshots/thrive_background.png" data-srcset="./assets/screenshots/thrive_background.png 300w,
-                    ./assets/screenshots/thrive_background.png 600w,
-                    ./assets/screenshots/thrive_background.png 900w">
-                    <div class="hero-gradient"></div>
-                    <div class="projects-header thrive">
-                        <h2>READY TO THRIVE</h2>
+                    " data-bg="./assets/screenshots/project_3/background.png" data-srcset="./assets/screenshots/project_3/background.png 300w,
+                    ./assets/screenshots/project_3/background.png 600w,
+                    ./assets/screenshots/project_3/background.png 900w"></div>
+                    <div class="projects-gradient"></div>
+                    <div class="projects-header projects-3">
+                        <h2>AG JEANS</h2>
                     </div>
                     <div class="projects-link-container">
-                        <div class="scrollLink-container"><a class="middle thrive-link"
-                                href="https://readytothrive.com/">VIEW SITE</a></div>
+                        <div class="scrollLink-container"><a class="middle"
+                                href="https://www.agjeans.com/" target="_blank">VIEW SITE</a></div>
                     </div>
                     <div class="projects-info-container lazyload">
-                        <p class="projects-info-inner">
-                            An info site about fruit smoothies built with Shopify. The page was built by me. Care was
-                            taken to optimize page load speed and responsiveness.
-                        </p>
+                        <div class="projects-info-inner">
+                            <h3>THE BRAND</h3>
+                            <p>
+                                - A direct to consumer store for a premium American denim brand generating $100m+ annually
+                            </p>
+                            <h3>MY CONTRIBUTION</h3>
+                            <p>
+                                - One of the senior developers responsible for development, code review, and deployment of numerous features on client's DTC storefront
+                            </p>
+                            <p>
+                                - Performed audits and implemented changes to optimize client's web core vitals and ADA compliance
+                            </p>
+                        </div>
                     </div>
                     <div class="projects-image-container" data-aos="fade-left" data-aos-duration="2000"
                         data-aos-anchor-placement='center-bottom'>
-                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/thrive_final-2.png 300w,
-                        ./assets/screenshots/thrive_final-2.png 600w,
-                        ./assets/screenshots/thrive_final-2.png 900w" alt="">
+                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/project_3/device.png 300w,
+                        ./assets/screenshots/project_3/device.png 600w,
+                        ./assets/screenshots/project_3/device.png 900w" alt="">
                     </div>
                 </li>
-                <li class="projects-block lazyload" data-sizes="auto" style="
-                    background-image: url('./assets/screenshots/gl_background.png');
+                <li class="projects-block">
+                    <div class="projects-background lazyload" data-sizes="auto" style="
+                    background-image: url('./assets/screenshots/project_4/background.png');
                     background-repeat: no-repeat;
                     background-size: cover;
                     background-position: center center;
-                    " data-bg="./assets/screenshots/gl_background.png" data-srcset="./assets/screenshots/gl_background.png 300w,
-                    ./assets/screenshots/gl_background.png 600w,
-                    ./assets/screenshots/gl_background.png 900w">
-                    <div class="hero-gradient"></div>
-                    <div class="projects-header gl">
-                        <h2>GIFT LIST</h2>
+                    " data-bg="./assets/screenshots/project_4/background.png" data-srcset="./assets/screenshots/project_4/background.png 300w,
+                    ./assets/screenshots/project_4/background.png 600w,
+                    ./assets/screenshots/project_4/background.png 900w"></div>
+                    <div class="projects-gradient"></div>
+                    <div class="projects-header projects-4">
+                        <h2>Nomad Goods</h2>
                     </div>
                     <div class="projects-link-container">
-                        <div class="scrollLink-container"><a class="middle gl-link"
-                                href="https://afternoon-gorge-27039.herokuapp.com/">VIEW SITE</a></div>
-                        <div class="scrollLink-container"><a class="middle gl-link"
-                                href="https://github.com/ecarlson1201/gift-list-client">FRONT END</a></div>
-                        <div class="scrollLink-container"><a class="middle gl-link"
-                                href="https://github.com/ecarlson1201/gift-list-api">BACK END</a></div>
+                        <div class="scrollLink-container"><a target="_blank" class="middle"
+                                href="https://nomadgoods.com/">VIEW SITE</a></div>
                     </div>
                     <div class="projects-image-container" data-aos="fade-right" data-aos-duration="2000"
                         data-aos-anchor-placement='center-bottom'>
-                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/gl_final-2.png 300w,
-                    ./assets/screenshots/gl_final-2.png 600w,
-                    ./assets/screenshots/gl_final-2.png 900w" alt="">
+                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/project_4/device.png 300w,
+                    ./assets/screenshots/project_4/device.png 600w,
+                    ./assets/screenshots/project_4/device.png 900w" alt="">
                     </div>
                     <div class="projects-info-container lazyload">
-                        <p class="projects-info-inner">
-                            Gift List is an online gift idea database that allows you to brainstorm gifts for
-                            people in your life by searching for gift ideas submitted by other users and saving them to
-                            your lists. The font end is built with React.js and Redux. The backend is built with Node.js
-                            and MongoDB. This site was conceived and constructed by me.
-                        </p>
+                        <div class="projects-info-inner">
+                            <h3>THE BRAND</h3>
+                            <p>
+                                - A direct to consumer store for a consumer electronics and accessories brand generating $20m+ annually
+                            </p>
+                            <h3>MY CONTRIBUTION</h3>
+                            <p>
+                                - One of the lead developers for a theme rebuild of client's store using cutting edge Next.js headless CMS 
+                            </p>
+                            <p>
+                                - Responsible for development, code review, and deployment of numerous features on client's DTC storefront
+                            </p>
+                        </div>
                     </div>
                 </li>
-                <li class="projects-block lazyload" data-sizes="auto" style="
-                    background-image: url('./assets/screenshots/tf_background.png');
+                <li class="projects-block">
+                    <div class="projects-background lazyload" data-sizes="auto" style="
+                    background-image: url('./assets/screenshots/project_5/background.png');
                     background-repeat: no-repeat;
                     background-size: cover;
                     background-position: center center;
-                    " data-bg="./assets/screenshots/tf_background.png" data-srcset="./assets/screenshots/tf_background.png 300w,
-                    ./assets/screenshots/tf_background.png 600w,
-                    ./assets/screenshots/tf_background.png 900w">
-                    <div class="hero-gradient"></div>
-                    <div class="projects-header tf">
-                        <h2>TIME FLIES</h2>
+                    " data-bg="./assets/screenshots/project_5/background.png" data-srcset="./assets/screenshots/project_5/background.png 300w,
+                    ./assets/screenshots/project_5/background.png 600w,
+                    ./assets/screenshots/project_5/background.png 900w"></div>
+                    <div class="projects-gradient"></div>
+                    <div class="projects-header projects-5">
+                        <h2>Stikwood</h2>
                     </div>
                     <div class="projects-link-container">
-                        <div class="scrollLink-container"><a class="middle tf-link"
+                        <div class="scrollLink-container"><a target="_blank" class="middle tf-link"
                                 href="https://blooming-thicket-82663.herokuapp.com/">VIEW SITE</a></div>
-                        <div class="scrollLink-container"><a class="middle tf-link"
-                                href="https://github.com/ecarlson1201/node-capstone">REPO</a></div>
                     </div>
                     <div class="projects-info-container lazyload">
-                        <p class="projects-info-inner">
-                            Time Flies is a scheduling app that determines the amount of unproductive time the user has
-                            during their day. A user can login and add their weekly schedule to the app. The app will
-                            then calculate
-                            how much time each day is being underutilized. The user can also modify their schedule by
-                            adding new entries or updating/deleting existing entries. The front end is built with HTML,
-                            CSS, and Javascript. The backend of is built with Node.js. This site was conceived and
-                            constructed by me.
-                        </p>
+                        <div class="projects-info-inner">
+                            <h3>THE BRAND</h3>
+                            <p>
+                                - Direct to consumer and B2B stores for a ceiling and wood wall paneling brand generating $10m+ annually
+                            </p>
+                            <h3>MY CONTRIBUTION working with DYODE</h3>
+                            <p>
+                                - One of the lead developers for a theme rebuild of client's store using cutting edge Next.js headless CMS 
+                            </p>
+                            <p>
+                                - Responsible for development, code review, and deployment of numerous features on client's DTC storefront
+                            </p>
+                                                        <p>
+                                - Performed audits and implemented changes to optimize client's web core vitals and ADA compliance
+                            </p>
+                        </div>
                     </div>
                     <div class="projects-image-container" data-aos="fade-left" data-aos-duration="2000"
                         data-aos-anchor-placement='center-bottom'>
-                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/tf_final-2.png 300w,
-                        ./assets/screenshots/tf_final-2.png 600w,
-                        ./assets/screenshots/tf_final-2.png 900w" alt="">
+                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/project_5/device.png 300w,
+                        ./assets/screenshots/project_5/device.png 600w,
+                        ./assets/screenshots/project_5/device.png 900w" alt="">
                     </div>
                 </li>
-                <li class="projects-block lazyload" data-sizes="auto" style="
-                    background-image: url('./assets/screenshots/cr_background.png');
+                <li class="projects-block">
+                    <div class="projects-background lazyload" data-sizes="auto" style="
+                    background-image: url('./assets/screenshots/project_6/background.png');
                     background-repeat: no-repeat;
                     background-size: cover;
                     background-position: center center;
-                    " data-bg="./assets/screenshots/cr_background.png" data-srcset="./assets/screenshots/cr_background.png 300w,
-                    ./assets/screenshots/cr_background.png 600w,
-                    ./assets/screenshots/cr_background.png 900w">
-                    <div class="hero-gradient"></div>
-                    <div class="projects-header cr">
-                        <h2>CODING RELOADED</h2>
+                    " data-bg="./assets/screenshots/project_6/background.png" data-srcset="./assets/screenshots/project_6/background.png 300w,
+                    ./assets/screenshots/project_6/background.png 600w,
+                    ./assets/screenshots/project_6/background.png 900w"></div>
+                    <div class="projects-gradient"></div>
+                    <div class="projects-header projects-6">
+                        <h2>Invisalign</h2>
                     </div>
                     <div class="projects-link-container">
-                        <div class="scrollLink-container"><a class="cr-link middle"
+                        <div class="scrollLink-container"><a target="_blank" class="cr-link middle"
                                 href="https://ecarlson1201.github.io/CodingReloaded/">VIEW SITE</a></div>
-                        <div class="scrollLink-container"><a class="cr-link middle"
-                                href="https://github.com/ecarlson1201/CodingReloaded">REPO</a></div>
                     </div>
                     <div class="projects-image-container" data-aos="fade-right" data-aos-duration="2000"
                         data-aos-anchor-placement='center-bottom'>
-                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/cr_final-2.png 300w,
-                    ./assets/screenshots/cr_final-2.png 600w,
-                    ./assets/screenshots/cr_final-2.png 900w" alt="">
+                        <img class="lazyload" data-sizes="auto" data-srcset="./assets/screenshots/project_6/device.png 300w,
+                    ./assets/screenshots/project_6/device.png 600w,
+                    ./assets/screenshots/project_6/device.png 900w" alt="">
                     </div>
                     <div class="projects-info-container lazyload">
-                        <p class="projects-info-inner">
-                            Coding Reloaded is a basic term search helper for beginning coders. It allows the user to
-                            search for a coding term and returns consise information, forum posts, and videos about the
-                            term. The site is built with HTML, CSS, JavaScript. This site was conceived and constructed
-                            by me.
-                        </p>
+                        <div class="projects-info-inner">
+                            <h3>THE BRAND</h3>
+                            <p>
+                                - A direct to consumer store for a teeth straightening brand generating $4b+ annually
+                            </p>
+                            <h3>MY CONTRIBUTION</h3>
+                            <p>
+                                - One of the senior developers responsible for development, code review, and deployment of numerous features on client's DTC storefront
+                            </p>
+                            <p>
+                                - Performed audits and implemented changes to optimize client's web core vitals and ADA compliance
+                            </p>
+                        </div>
                     </div>
                 </li>
             </ul>
         </div>
     </div>
-    <div class="skills-container lazyload" data-sizes="auto" style="
+    <div class="title-container lazyload" data-sizes="auto" style="
             background-image: url('./assets/chalk-background-small.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            " data-bg="./assets/chalk-background.jpg" data-srcset="./assets/chalk-background.jpg 300w,
+            ./assets/chalk-background.jpg 600w,
+            ./assets/chalk-background.jpg 900w">
+            <h2>SKILLS</h2>
+    </div>
+        <div class="skills-container lazyload" data-sizes="auto" style="
+            background-image: url('./assets/about-1.jpg');
             background-repeat: no-repeat;
             background-size: cover;
             background-position: center center;
             " data-bg="./assets/about-1.jpg" data-srcset="./assets/about-1.jpg 300w,
             ./assets/about-1.jpg 600w,
             ./assets/about-1.jpg 900w">
-        <a id='skills' class="anchor"></a>
-        <div class="skills-inner">
+            <div class="skills-inner">
+            <a id='skills' class="anchor"></a>
             <div class="skills-column" data-aos="fade-right" data-aos-duration="1000"
                 data-aos-anchor-placement='center-bottom'>
                 <h2>Front End</h2>
@@ -344,8 +404,8 @@
                     <li class="logo"><img class="skills-logo" src="./assets/logos/shopify-logo.png"
                             alt="redux-logo"><br><span>Shopify</span>
                     </li>
-                    <li class="logo"><img class="skills-logo" src="./assets/logos/jquery-logo.png"
-                            alt="jquery-logo"><br><span>jQuery</span></li>
+                    <li class="logo"><img class="skills-logo" src="./assets/logos/nextjs.png"
+                            alt="next-js-logo"><br><span>Next.js</span></li>
                 </ul>
             </div>
             <div class="skills-column" data-aos="fade-up" data-aos-duration="1000"
@@ -419,7 +479,7 @@
             </div>
             <p>I'm currently available for freelance and full time opportunities.</p>
             <p>I look forward to chatting about developing your next project!</p>
-            <div class="copyright">©2020 Eric Carlson Development</div>
+            <div class="copyright">©2027 Eric Carlson Development</div>
         </div>
     </footer>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
