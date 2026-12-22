@@ -43,6 +43,7 @@ li{
     width: 110%;
     height: 110%;
     filter: blur(8px);
+    z-index: 0;
 }
 
 .headshot-mobile,
@@ -369,6 +370,7 @@ a.middle:hover:before {
     width: 110%;
     height: 110%;
     filter: blur(8px);
+    z-index: 0;
 }
 .projects-background{
     position: absolute;
@@ -378,6 +380,7 @@ a.middle:hover:before {
     width: 110%;
     height: 110%;
     filter: blur(8px);
+    z-index: 0;
     top: -10px;
 }
 
